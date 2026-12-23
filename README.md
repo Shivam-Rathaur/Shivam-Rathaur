@@ -3,27 +3,27 @@
 </p>
 
 <p align="center">
-  <a href="https://shivam-rathaur.github.io/"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shivam-rathaur/"><strong>LinkedIn</strong></a>
+  <a href="https://shivam-rathaur.github.io/"><img src="./portfolio-link.png" width="116" alt="Portfolio website"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/shivam-rathaur/"><img src="./linkedin-link.png" width="116" alt="LinkedIn profile"></a>
 </p>
 
-I’m a B.Tech student at IIT Hyderabad. I build Python applications and use machine learning to work through questions like who might default on a loan or what drives employee attrition. I’m interested in taking those models from notebooks into tools people can use.
+I’m a B.Tech student at IIT Hyderabad. I build Python apps and train models for questions like who might default on a loan or what drives employee attrition. I’m interested in turning notebook experiments into tools people can use.
 
 ## Featured projects
 
-### [Smart To-Do](https://github.com/Shivam-Rathaur/smart-todo-streamlit)
-**Python · Streamlit · SQLite**  
-A task manager with priorities, deadlines, and an AI feature that suggests a concrete first step when you’re stuck. It offers a fallback tip when the AI service is unavailable.
+<a href="https://github.com/Shivam-Rathaur/smart-todo-streamlit"><img src="./smart-todo-card.gif" width="100%" alt="Smart To-Do — Python, Streamlit, and SQLite. View repository."></a>
 
-### [Employee Retention Strategy](https://github.com/Shivam-Rathaur/GCI-2025-Final-Assignment---Strategic-Workforce-Retention-Financial-Optimization-Project)
-**Python · LightGBM · Jupyter**  
-An attrition model with a reported ROC AUC of **0.85** and a simulation of the costs and potential savings of a targeted retention program.
+A task manager with priorities, deadlines, and AI suggestions for getting started when a task feels stuck. It offers a fallback tip when the AI service is unavailable.
 
-### [Credit Risk Prediction](https://github.com/Shivam-Rathaur/Credit-Risk-Prediction---Data-Analysis-Competition---GCI-2025)
-**Python · LightGBM · scikit-learn**  
-A loan-default classification pipeline built for GCI 2025, with feature engineering and model ensembling. It earned a reported competition score of **0.7527**.
+<a href="https://github.com/Shivam-Rathaur/GCI-2025-Final-Assignment---Strategic-Workforce-Retention-Financial-Optimization-Project"><img src="./retention-card.png" width="100%" alt="Employee Retention Strategy — Python, LightGBM, and Jupyter. View repository."></a>
 
-### [Personal Portfolio](https://shivam-rathaur.github.io/)
-**HTML · CSS · JavaScript**  
-A portfolio site I built to share my projects, experience, and résumé. [View source](https://github.com/Shivam-Rathaur/shivam-rathaur.github.io)
+An attrition model that reached **0.85 ROC AUC** in the project evaluation, with a simulation of the costs and potential savings of targeted retention offers.
+
+<a href="https://github.com/Shivam-Rathaur/Credit-Risk-Prediction---Data-Analysis-Competition---GCI-2025"><img src="./credit-risk-card.png" width="100%" alt="Credit Risk Prediction — Python, LightGBM, and scikit-learn. View repository."></a>
+
+A loan-default prediction pipeline built for GCI 2025, with feature engineering and model ensembling. It earned a **0.7527 competition score**.
+
+<a href="https://shivam-rathaur.github.io/"><img src="./portfolio-card.png" width="100%" alt="Personal Portfolio — HTML, CSS, and JavaScript. Visit website."></a>
+
+My portfolio site brings together project write-ups, experience, and my résumé. [View source](https://github.com/Shivam-Rathaur/shivam-rathaur.github.io)
