@@ -12,6 +12,10 @@ I’m a B.Tech student at IIT Hyderabad. I build Python apps and train models fo
 
 ## Featured projects
 
+<a href="https://shivam-rathaur.github.io/#graamya"><img src="./graamya-card.png" width="100%" alt="Graamya Social Impact Challenge — customer research, sales strategy, and team coordination. View project write-up."></a>
+
+As team sub-leader, I helped redirect outreach toward customers who valued the products’ quality and sourcing. The team received **131 orders** and made **₹80,853.50 in sales** in 48 hours. [View the team presentation (PDF)](https://shivam-rathaur.github.io/assets/documents/graamya-social-impact-challenge-presentation.pdf)
+
 <a href="https://github.com/Shivam-Rathaur/smart-todo-streamlit"><img src="./smart-todo-card.gif" width="100%" alt="Smart To-Do — Python, Streamlit, and SQLite. View repository."></a>
 
 A task manager with priorities, deadlines, and AI suggestions for getting started when a task feels stuck. It offers a fallback tip when the AI service is unavailable.
